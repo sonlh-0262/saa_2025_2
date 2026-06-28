@@ -12,7 +12,16 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Kit tooling — not part of the app source.
+    ".claude/**",
   ]),
+  // Test files legitimately use `any` for mock shaping.
+  {
+    files: ["**/*.test.ts", "**/*.test.tsx", "vitest.setup.ts", "vitest.config.ts"],
+    rules: {
+      "@typescript-eslint/no-explicit-any": "off",
+    },
+  },
 ]);
 
 export default eslintConfig;

@@ -1,0 +1,10 @@
+{
+  "login": {
+    "subtitle": "Begin your journey with SAA 2025.",
+    "tagline": "Sign in to explore!",
+    "button": "LOGIN With Google",
+    "footer": "Copyright belongs to Sun* © 2025",
+    "error": "Login failed. Please try again.",
+    "loading": "Loading..."
+  }
+}

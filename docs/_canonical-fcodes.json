@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-06-28T00:47:00Z",
+  "plan": "260628-0047-login-screen-saa2025",
+  "features": [
+    {
+      "fcode": "F001",
+      "name": "Login",
+      "slug": "F001_Login",
+      "priority": "P1",
+      "type": "mixed",
+      "related": {
+        "screens": [
+          "SCR001_Login"
+        ],
+        "user_stories": [],
+        "routes": [],
+        "models": [],
+        "bl": [],
+        "perms": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "score": 8.5,
+  "criticalCount": 0,
+  "decision": "SEALED",
+  "acceptanceCovered": [
+    "Unauthenticated user sees the Login screen — verified via lib/auth/route-rules tests (isPublicPath /login) + proxy guard; 151 tests green",
+    "Authenticated user is redirected to /todo — proxy.ts getUser-based guard + app/page.tsx auth-aware redirect; route-rules tests cover the matrix",
+    "Login with Google via Supabase OAuth redirects to /todo on success — app/auth/callback/route.ts exchangeCodeForSession→/todo, callback route tests (14) green",
+    "Login failure shows the inline error message — login-hero error slot (role=alert) + ?error=oauth seed; login-hero RTL tests assert it",
+    "Language selector switches UI between VN and EN and persists via NEXT_LOCALE cookie — set-locale action (allow-list) + locale mapping tests + message-catalog parity tests",
+    "OAuth callback validates the next param against open-redirect — callback tests reject //evil.com and http://evil.com, accept relative paths"
+  ],
+  "regressionChecked": [
+    "npm run build passes (5 routes + Proxy)",
+    "create-next-app boilerplate replaced; app/page.tsx redirect verified non-looping (login public, authed bounced to /todo)",
+    "npx tsc --noEmit clean; npm run lint clean; 151 vitest tests green"
+  ],
+  "contractStatus": "PASS",
+  "refuted": [],
+  "unproven": [],
+  "reachableRegressions": []
+}

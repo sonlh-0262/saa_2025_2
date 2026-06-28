@@ -1,0 +1,10 @@
+# Test run (post-review-fixes) — 2026-06-28T13:15:51Z
+```
+ ✓ app/__tests__/login-hero.test.tsx (43 tests) 330ms
+
+ Test Files  6 passed (6)
+      Tests  151 passed (151)
+   Start at  20:15:52
+   Duration  1.35s (transform 272ms, setup 1.11s, collect 411ms, tests 412ms, environment 2.40s, prepare 498ms)
+
+```

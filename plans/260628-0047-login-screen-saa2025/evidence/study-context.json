@@ -1,0 +1,30 @@
+{
+  "task": "Implement the SAA 2025 Login screen (MoMorph GzbNeVGJHz): UI + Supabase Google OAuth, next-intl VN/EN i18n, proxy.ts route protection, and integration.",
+  "mode": "interactive",
+  "acceptanceCriteria": [
+    "Unauthenticated user sees the Login screen",
+    "Authenticated user is redirected to /todo",
+    "Login with Google via Supabase OAuth redirects to /todo on success",
+    "Login failure shows the inline error message",
+    "Language selector switches UI between VN and EN and persists via NEXT_LOCALE cookie",
+    "OAuth callback validates the next param against open-redirect"
+  ],
+  "touchpoints": [
+    "app/(auth)/login/**",
+    "app/auth/callback/route.ts",
+    "app/todo/page.tsx",
+    "app/page.tsx",
+    "proxy.ts",
+    "lib/supabase/**",
+    "lib/auth/**",
+    "i18n/**",
+    "messages/**",
+    "app/actions/set-locale.ts"
+  ],
+  "blastRadius": "Greenfield app — new auth + i18n + middleware infrastructure; root and login routes; no pre-existing features to regress beyond create-next-app boilerplate (replaced).",
+  "contracts": [
+    "Supabase Auth (@supabase/ssr) Google OAuth; all Google accounts allowed",
+    "next-intl cookie mode (NEXT_LOCALE), locales vi (default) + en",
+    "Next.js 16 proxy.ts route protection; /auth/callback public; /todo protected"
+  ]
+}
