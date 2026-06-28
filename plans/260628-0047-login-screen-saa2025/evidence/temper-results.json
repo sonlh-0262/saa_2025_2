@@ -1,0 +1,32 @@
+{
+  "commands": [
+    {
+      "command": "npm run test:run",
+      "exitCode": 0,
+      "status": "pass",
+      "summary": "Vitest: 151 passed (6 files) — locale mapping, route-rules, OAuth callback, set-locale, login-hero, message catalogs",
+      "ts": "2026-06-28T15:10:00Z"
+    },
+    {
+      "command": "npx tsc --noEmit",
+      "exitCode": 0,
+      "status": "pass",
+      "summary": "TypeScript typecheck clean (no errors)",
+      "ts": "2026-06-28T15:10:30Z"
+    },
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "status": "pass",
+      "summary": "next build succeeded — 5 routes (/, /login, /auth/callback, /todo, /_not-found) + Proxy compiled",
+      "ts": "2026-06-28T15:11:00Z"
+    },
+    {
+      "command": "npm run lint",
+      "exitCode": 0,
+      "status": "pass",
+      "summary": "ESLint clean (0 errors, 0 warnings)",
+      "ts": "2026-06-28T15:11:30Z"
+    }
+  ]
+}

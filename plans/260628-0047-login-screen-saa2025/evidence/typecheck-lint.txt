@@ -1,0 +1,9 @@
+# tsc --noEmit
+CLEAN (exit 0)
+
+# eslint (npm run lint)
+
+> saa_2025_2@0.1.0 lint
+> eslint
+
+CLEAN (exit 0)

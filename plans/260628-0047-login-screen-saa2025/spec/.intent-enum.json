@@ -1,0 +1,5 @@
+{
+  "mode": "single",
+  "intents": ["User logs in to SAA 2025 via Google (Supabase OAuth) and is routed to /todo"],
+  "justification": ""
+}
